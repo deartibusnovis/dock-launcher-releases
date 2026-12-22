@@ -18,7 +18,7 @@ Launcher a dock per Windows 10/11, in stile macOS: icone che si ingrandiscono al
 
 ## Installazione
 
-1. Scarica `DockLauncher-Setup-x.y.z.exe` dall'ultima [Release](https://github.com/flashbackpa/dock-launcher-releases/releases/latest).
+1. Scarica `DockLauncher-Setup-x.y.z.exe` dall'ultima [Release](https://github.com/deartibusnovis/dock-launcher-releases/releases/latest).
 2. Avvialo. L'installazione e' per il solo utente in `%LOCALAPPDATA%\Programs\DockLauncher`, non servono permessi di amministratore ne' Python.
 3. Al primo avvio la barra contiene Esplora file e i tre plugin. Clic destro sulla barra per aggiungere elementi e cambiare le impostazioni.
 
@@ -30,10 +30,10 @@ La configurazione e la cronologia della Clipboard sono in `%APPDATA%\dock`. Per 
 
 Dock Launcher is a macOS-style dock for Windows 10/11 (64-bit): magnifying icons, pop-up folders (also "live" folders that mirror a disk folder), media previews, autohide, running-app indicators and plugins (clipboard history, installed programs, startup manager). The user interface is in Italian.
 
-Download `DockLauncher-Setup-x.y.z.exe` from the latest [release](https://github.com/flashbackpa/dock-launcher-releases/releases/latest) and run it: per-user install, no admin rights, no Python needed.
+Download `DockLauncher-Setup-x.y.z.exe` from the latest [release](https://github.com/deartibusnovis/dock-launcher-releases/releases/latest) and run it: per-user install, no admin rights, no Python needed.
 
 ## Licenze
 
-Il codice di Dock Launcher e' rilasciato con licenza MIT (vedi [LICENSE](LICENSE)). Questo repository contiene solo i pacchetti di installazione. I componenti di terze parti e le loro licenze sono elencati in [THIRD-PARTY.md](THIRD-PARTY.md); i testi completi sono installati nella cartella `licenses` del programma.
+Il codice di Dock Launcher e' rilasciato con licenza MIT (vedi [LICENSE](LICENSE)). Questo repository contiene solo i pacchetti di installazione; i sorgenti sono in [dock-launcher](https://github.com/deartibusnovis/dock-launcher). I componenti di terze parti e le loro licenze sono elencati in [THIRD-PARTY.md](THIRD-PARTY.md); i testi completi sono installati nella cartella `licenses` del programma.
 
 Creato da Roberto Agria e Claude.
